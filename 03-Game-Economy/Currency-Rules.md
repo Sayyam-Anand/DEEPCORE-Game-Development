@@ -1,6 +1,10 @@
-# Currency Rules
+# Currency and Monetisation Rules
 
-DEEPCORE has two main currencies: Coins and Mythril. They have different sources and uses.
+DEEPCORE is being designed for more than one possible platform. The core resource and currency rules should be kept separate from the way each platform sells content.
+
+## Core currencies
+
+The current design uses two currencies: Coins and Mythril. Their in-game uses are defined below. These rules currently describe the Roblox-oriented economy; the standalone PC version may need a different acquisition and monetisation model.
 
 ## Coins
 
@@ -16,7 +20,7 @@ Headquarters expansion includes floor upgrades, facility unlocks, garage expansi
 
 Coins cannot be used to buy tools, upgrade tools, buy crafting materials or purchase general equipment.
 
-Coin bundles may be purchased with Robux. This changes how Coins are acquired, not what Coins can be spent on.
+In the Roblox version, Coin bundles may be purchased with Robux. This changes how Coins are acquired, not what Coins can be spent on.
 
 ## Mythril
 
@@ -28,9 +32,9 @@ Mythril is a fictional secret mineral that may drop randomly while mining.
 
 The average is not a guarantee. The exact definition of an eligible attempt still needs to be decided.
 
-Mythril can be used to obtain eligible premium tools, machines and industrial equipment, and to unlock additional permanent research-buff slots.
+Mythril can be used to obtain eligible premium tools, machines and industrial equipment, and to unlock additional permanent research slots.
 
-Mythril is non-transferable.
+Mythril is non-transferable in the Roblox design.
 
 ## Coin-to-Mythril conversion
 
@@ -42,9 +46,9 @@ Coins can be converted into Mythril. Mythril cannot be converted back into Coins
 
 For reference, 25,000 Coins convert to 2,500 Mythril.
 
-## Premium product pricing
+## Roblox premium product pricing
 
-For products that support both Robux and Mythril, the Mythril price is:
+For Roblox products that support both Robux and Mythril, the Mythril price is:
 
 **Mythril price = 25 × Robux price**
 
@@ -58,12 +62,29 @@ Examples:
 
 Some products are Robux-exclusive and do not have a Mythril alternative.
 
+These are Roblox-specific rules. They should not be copied directly into the standalone PC economy.
+
+## Standalone PC monetisation
+
+The standalone PC version does not yet have a confirmed business model.
+
+Possible models to evaluate later include:
+- Paid base game
+- Optional downloadable content
+- Cosmetic purchases
+- Optional in-game purchases
+
+If a PC version uses an in-game currency with a real-money purchase price, the pricing and earning rules must be specified separately. A real-money purchase price does not mean players can withdraw earned currency or exchange it for cash.
+
+No real-money prices, conversion rates, cash-out features or player-to-player financial transfers have been approved.
+
 ## Economy boundaries
 
-- No player-to-player trading or resource transfers.
-- No additional Coin spending categories without revising this design rule.
-- Free progression must remain possible.
+- The Roblox version has no player-to-player trading or resource transfers.
+- Coins retain exactly three uses unless this rule is formally revised.
+- Free progression must remain possible in the Roblox version.
 - Premium products may provide advantages or convenience, but should not make the full free progression impossible.
+- Platform-specific monetisation must follow the relevant platform's policies.
 
 ## Still to specify
 
@@ -72,5 +93,7 @@ Some products are Robux-exclusive and do not have a Mythril alternative.
 - Repair costs
 - Exact Mythril drop denominator
 - Which premium products accept Mythril
-- Prices for premium products
-- How conversion is presented in the user interface
+- Roblox premium product prices
+- Standalone PC business model and pricing
+- Whether any PC version currency is purchasable with real money
+- How platform-specific purchases are presented in the interface
