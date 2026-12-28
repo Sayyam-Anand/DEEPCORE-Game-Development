@@ -10,7 +10,9 @@ There are two possible versions:
 - **Standalone PC game:** A full simulator game intended for platforms such as Steam or the Epic Games Store.
 - **Roblox version:** An adaptation of the same core design for Roblox, including its technical limits, multiplayer structure and platform economy.
 
-The two versions can share the main gameplay systems. Their controls, interface, technical implementation, multiplayer features and monetisation do not have to be identical.
+The two versions can share the main gameplay systems. Their controls, interface, technical implementation, multiplayer features, NPC and mission scope, and monetisation do not have to be identical.
+
+The standalone PC version is planned as a single-player game with NPCs and missions. NPCs will provide services and issue missions. The mission system will include both simple tasks and longer, multi-stage assignments. The Roblox adaptation will not have a dedicated NPC or mission system under the current design.
 
 > **Current status:** Pre-production. I have developed the core concept and a growing set of design rules. There is no playable build on either platform.
 
@@ -27,7 +29,7 @@ The two versions can share the main gameplay systems. Their controls, interface,
 | Mine structure | 30 initial levels divided into 6 geological tiers |
 | Resource catalogue | 51 elements and metals |
 | Progression goal | Around 30–50 hours for a dedicated player to reach Miner GOD |
-| Multiplayer | Platform-specific; the current design includes private mines and a shared surface for the Roblox adaptation |
+| Multiplayer | Standalone PC: single-player; Roblox: shared surface world with private mines |
 | Current stage | Game design and pre-production |
 
 These are design targets and current decisions. They have not yet been tested in a playable build.
