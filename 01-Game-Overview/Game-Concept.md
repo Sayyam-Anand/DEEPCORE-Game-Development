@@ -2,58 +2,85 @@
 
 ## Project status
 
-DEEPCORE is currently in pre-production. This document describes the intended game. There is no playable Roblox build yet.
+DEEPCORE is in pre-production. This document describes the intended game and its main systems. There is no playable build yet.
+
+## Project direction
+
+DEEPCORE is being designed as a platform-independent mining, industry, exploration and survival simulator.
+
+The core design should be usable as the basis for two possible versions:
+
+1. **Standalone PC game:** A full simulator game intended for platforms such as Steam or the Epic Games Store.
+2. **Roblox version:** An adaptation of the same game systems for Roblox.
+
+The main gameplay rules can be shared, but the versions may need different controls, interfaces, technical systems, multiplayer features and monetisation. Those platform-specific decisions should not change the core design without a reason.
 
 ## Core idea
 
-DEEPCORE is a Roblox Mining Tycoon / Simulator / Survival game.
+Players begin with basic mining equipment and a small industrial headquarters. They explore an underground mine, find geological deposits, extract resources, make better equipment, deal with underground hazards and expand their industrial operation.
 
-Players begin as beginner miners with basic tools and a personal headquarters. They descend through their own underground mine, collect geological resources, make better equipment, deal with underground hazards and expand an industrial headquarters.
-
-The main progression loop connects mining, resource collection, crafting, survival and base expansion.
+The main progression loop connects exploration, mining, resource collection, processing, crafting, survival and base expansion.
 
 ## Player experience
 
 A player should be able to:
 
-1. Enter their personal mine and explore its geological levels.
-2. Find deposits and mine materials using compatible equipment.
-3. Manage backpack space and decide what to carry or bank.
-4. Return to the surface, process or sell resources, and improve their operation.
-5. Craft equipment and prepare for more difficult levels.
-6. Reach new geological tiers, earn higher miner ranks and expand the headquarters.
+1. Enter the mine and explore its geological levels.
+2. Search for deposits and decide which ones are worth mining.
+3. Extract materials using compatible equipment.
+4. Manage backpack space and decide what to carry or bank.
+5. Return to the headquarters, process or sell resources, and improve the operation.
+6. Craft equipment and prepare for more difficult levels.
+7. Reach new geological tiers, earn higher miner ranks and expand the headquarters.
 
 The intended progression time for a dedicated player to reach Miner GOD is approximately 30–50 hours. This is a design target, not a tested result.
 
-## World structure
+## World and multiplayer direction
 
-- The surface is a shared world with personal plots, forest areas, mine entrances and shared service facilities.
-- Each player has a private mine with the same general geological layout and mechanics.
-- Mine progression, resources, ranks and headquarters development are independent for each player.
-- Players may visit another player's surface headquarters. Visits are observational only.
-- Visitors cannot enter another player's underground mine, take resources, operate machinery or change anything.
+The current Roblox adaptation uses a shared surface world with personal plots, forest areas, mine entrances and shared service facilities. Each player has a private mine with independent resources and progression.
+
+Players may visit another player's surface headquarters, but visits are observational only. Visitors cannot enter another player's underground mine, take resources, operate machinery or change anything.
+
+The standalone PC version's world and multiplayer structure are not decided yet. It may use a different world structure if that better fits the final game and platform.
 
 ## Main systems
 
 | System | Purpose |
 |---|---|
-| Mining | Find and extract geological resources |
+| Exploration and detection | Search for deposits and decide where to mine |
+| Mining | Extract geological resources |
 | Equipment | Set mining capability, speed, durability and protection |
+| Ore quality | Give resources different quality grades and values |
 | Survival | Make underground hazards matter without relying on random deaths |
 | Resource collection | Track discovered materials, quantities and quality |
 | Crafting and processing | Turn collected materials into useful equipment and products |
-| Economy | Give Coins and Mythril separate, defined uses |
+| Economy | Give currencies and purchases separate, defined uses |
 | Headquarters | Expand the player's industrial operation |
 | Progression | Connect mine depth, discoveries, activity and miner ranks |
 
 ## Design boundaries
 
-- Free players must be able to complete the full progression.
-- Premium purchases may offer advantages, convenience, information or exclusive equipment, but should not make free progression impossible.
-- There is no player-to-player trading or resource transfer.
-- There is no cooperative mining or shared underground progression.
-- Each player manages their own mine and operation.
+- The core progression and mining systems should not depend on a single platform.
+- Free progression must remain possible in the Roblox version.
+- Premium purchases may offer advantages, convenience, information or exclusive equipment, but should not make the full free progression impossible.
+- The Roblox adaptation has no player-to-player trading or resource transfer under the current design.
+- The Roblox adaptation has no cooperative mining or shared underground progression.
+- Standalone PC multiplayer and trading rules remain TBD.
+
+## Platform-specific decisions
+
+The following should be documented separately for each version:
+
+- Controls and camera
+- Interface and input layout
+- Performance and technical limits
+- Multiplayer and save systems
+- Storefront and monetisation
+- Platform policies and payment systems
+- Content updates and post-launch operations
+
+A Roblox purchase using Robux should not automatically be assigned the same price or function in the standalone PC version. PC pricing, downloadable content and any real-money-linked currency system remain TBD.
 
 ## Open questions
 
-The exact resource distribution across mine levels, crafting recipes, machine catalogue, prices and progression thresholds are still being specified.
+Crafting recipes, machine specifications, exact balancing values, standalone PC multiplayer, platform-specific monetisation and the final production scope still need to be specified.
