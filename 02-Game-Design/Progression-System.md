@@ -56,6 +56,8 @@ This gives players a record of their progress beyond simply reaching a deeper le
 
 Miner GOD is the highest planned rank and a major progression milestone.
 
+The following reward package currently describes the Roblox version. The standalone PC version's equivalent rewards and monetisation rules are TBD.
+
 On the first achievement of Miner GOD, the player receives:
 
 - A one-time 50% discount on eligible Robux marketplace items for 48 hours
