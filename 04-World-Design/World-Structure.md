@@ -1,5 +1,9 @@
 # World Structure
 
+## Scope
+
+This document describes the current Roblox world implementation. The standalone PC version may use a different world and multiplayer structure; that design remains TBD.
+
 ## Surface world
 
 DEEPCORE uses a shared surface world. It contains:
