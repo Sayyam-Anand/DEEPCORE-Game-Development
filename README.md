@@ -1,116 +1,164 @@
 # DEEPCORE
-### Original Roblox Mining Tycoon · Simulator · Survival Concept
+### Roblox Mining Tycoon / Simulator / Survival
 
-DEEPCORE is an original Roblox game concept built around private underground mines, geological resource discovery, industrial base expansion, equipment progression, and environmental survival.
+DEEPCORE is a Roblox game concept I have been working on. The idea is to let players start as beginner miners, explore their own underground mine, collect geological resources, make better equipment, deal with underground hazards and expand an industrial headquarters.
 
-This repository is the design and production-planning workspace for DEEPCORE. It records the game's systems, design decisions, unresolved questions, and preparation for a potential development partnership with an established Roblox studio.
+I want the game to have long-term progression, but I also want its systems to make sense. The resources, equipment, mining requirements, economy and player progression should work together.
 
-> **Project status:** Pre-production / game design. DEEPCORE is currently a documented concept; a playable Roblox implementation has not yet been developed or released.
+I created this repository to document the project properly, keep track of my decisions and prepare DEEPCORE for a possible development partnership with an established Roblox studio.
+
+> **Current status:** Pre-production. I have developed the core concept and game design documentation. There is no playable Roblox version yet.
 
 ---
 
-## At a glance
+## Project overview
 
-| Item | Current direction |
+| Detail | Current plan |
 |---|---|
 | Platform | Roblox |
-| Genre | Mining tycoon / simulator / survival |
-| Core experience | Mine, discover, process, craft, expand, survive |
-| World structure | Shared surface world with individual private mines |
-| Initial mine scope | 30 levels across 6 geological tiers |
-| Resource catalogue | 51 elements and metals, with additional minerals still under consideration |
-| Progression target | Approximately 30–50 hours to reach Miner GOD for a dedicated player |
-| Multiplayer | Shared surface; underground progression is private and independent |
-| Development stage | Design and production planning |
+| Genre | Mining tycoon, simulator and survival |
+| Main activity | Explore, mine, process resources, craft equipment and expand your base |
+| Mine structure | 30 initial levels divided into 6 geological tiers |
+| Resource catalogue | 51 elements and metals |
+| Progression goal | Around 30–50 hours for a dedicated player to reach Miner GOD |
+| Multiplayer | Shared surface area; each player has their own private mine |
+| Current stage | Game design and pre-production |
 
-## Core gameplay loop
+These are the current plans. Some values and systems still need to be specified and tested.
 
-1. **Descend:** Enter your private mine and explore deeper geological levels.
-2. **Discover:** Locate deposits and identify elements, metals, and other geological materials.
-3. **Extract:** Use compatible equipment to mine deposits with different quality grades.
-4. **Process:** Store, smelt, and process materials at your headquarters.
-5. **Craft:** Create tools, protective equipment, machines, vehicles, and industrial components.
-6. **Expand:** Develop a vertically expanding industrial headquarters.
-7. **Survive:** Read environmental warnings and manage hazards such as cave-ins and gas explosions.
-8. **Progress:** Advance through miner ranks, geological tiers, and the long-term Miner GOD achievement.
+## How the game works
 
-## Design pillars
+A player starts with basic tools and a small headquarters. They enter their private mine, collect resources and use what they find to improve their equipment and industrial facilities.
 
-- **Geology-led progression:** Geological tiers organise discovery and progression. Crustal abundance is used as a broad rarity guide, not as a literal depth or ore-grade model.
-- **Meaningful equipment compatibility:** Mining power does not bypass an ore's material requirements.
-- **Private underground progression:** Each player has an independent mine and resource progression. Surface visits are observational; stealing, griefing, and resource transfers are not part of the design.
-- **Industrial development:** Facilities are integrated into one expanding headquarters rather than scattered across separate buildings.
-- **Readable survival:** Hazards should provide environmental or detector warnings where practical, rather than relying on arbitrary deaths.
-- **Free progression remains viable:** Premium purchases may offer convenience, information, or stronger equipment, but the full progression path should remain achievable without Robux.
+The main gameplay cycle is:
 
-## Major systems
+1. Enter the mine and explore new levels.
+2. Find deposits and identify the resources available.
+3. Mine deposits using equipment that meets their material requirements.
+4. Bring collected resources back to the headquarters.
+5. Sell, smelt or process materials.
+6. Use materials to make equipment, machines, vehicles and other items.
+7. Expand the headquarters and prepare for deeper mine levels.
+8. Manage hazards and continue progressing through the miner ranks.
 
-| System | Design scope |
+The aim is to give players a reason to keep exploring and improving their mining operation.
+
+## Main design decisions
+
+### Mining and resources
+
+The initial plan includes 30 mine levels and 6 geological tiers. The resource catalogue currently contains 51 elements and metals. I am also considering additional minerals and geological materials.
+
+Crustal abundance is being used as a general guide for resource rarity. It does not automatically decide the exact mine level, deposit quantity or ore quality.
+
+Deposits have limited quantities and regenerate after a cooldown. Extracted resources can have Poor, Medium or Good quality.
+
+### Equipment
+
+Different deposits have different pickaxe material requirements. A stronger mining-power statistic should not allow a player to mine a material with an incompatible tool.
+
+Equipment includes pickaxes, axes, shovels, backpacks, protective gear, machines and vehicles. The complete compatibility list and crafting requirements still need to be finalised.
+
+### Survival
+
+The initial hazards include cave-ins and gas explosions. Players should receive warnings through environmental signs, sounds or detectors where possible.
+
+Death has a cost, but I want players to have a reasonable chance to recognise danger and react before it happens.
+
+### Headquarters
+
+Each player has one personal industrial headquarters. Its facilities include storage, smelting, power generation, processing and a vehicle garage.
+
+The building expands vertically as the player spends Coins on base expansion. Facilities and machinery are unlocked within the building.
+
+### Economy
+
+The game uses two currencies:
+
+- **Coins:** Used for repairs, Mythril conversion and headquarters expansion.
+- **Mythril:** A rare mineral used for eligible premium equipment, machines and additional research slots.
+
+Coins are earned by selling raw or processed resources. The intended free progression path should remain achievable without Robux.
+
+### Progression
+
+Players progress through miner ranks as they explore geological tiers, discover resources and complete mining requirements.
+
+Miner GOD is the long-term achievement. It has additional rewards and an optional restart system.
+
+The exact rank requirements and balancing values still need to be completed.
+
+## What I have planned so far
+
+| Area | Current work |
 |---|---|
-| Mining and deposits | Finite deposits, regeneration cooldowns, quality grades, tool compatibility |
-| Resources and collection | 51-element catalogue, discovery tracking, mined quantities, quality records |
-| Equipment and crafting | Pickaxes, axes, shovels, backpacks, protective gear, machinery and vehicles |
-| Survival | Cave-ins, gas explosions, warning cues, checkpoints and carried-resource loss |
-| Economy | Coins for repairs, Mythril conversion and headquarters expansion; Mythril as a rare premium currency |
-| Headquarters | Warehouse, smelting, power, processing and garage facilities in one expandable building |
-| Research | Permanent stat buffs and additional research slots |
-| Vehicles | Minecart, excavator, drilling vehicle, underground locomotive and heavy transport truck |
-| Long-term progression | Miner ranks, Miner GOD rewards and optional restart |
+| Game concept | Core idea and gameplay cycle defined |
+| Mining | Main rules and deposit system defined |
+| Resources | 51-element catalogue prepared |
+| Equipment | Main equipment categories and compatibility principle defined |
+| Survival | Initial hazards and death rules defined |
+| Economy | Coin and Mythril uses defined |
+| Headquarters | Main building and facility structure defined |
+| Progression | Miner ranks and Miner GOD rewards defined |
+| Production details | Recipes, prices, exact level distribution and other values still need work |
 
-Details that are still being balanced are marked as **TBD** in the relevant design documents. Examples include exact resource placement by level, crafting recipes, item prices, rank thresholds, hazard tuning, and vehicle statistics.
+I will keep unfinished decisions marked as **TBD** until they are properly specified. I don't want provisional numbers to be mistaken for final game rules.
 
-## Repository roadmap
+## Why I created this repository
 
-The repository is being organised around these workstreams:
+I want one place where the complete project can be followed. It should show how the game is planned, what decisions have been made, what still needs work and how the design changes over time.
 
-| Workstream | Intended contents | Status |
-|---|---|---|
-| Game overview | Concept, audience, gameplay loop, design pillars | In progress |
-| Game systems | Mining, survival, equipment, headquarters, multiplayer | Planned |
-| Resource design | Geological tiers, resource catalogue, level distribution | Planned |
-| Economy | Coin, Mythril, processing values, monetisation and balancing | Planned |
-| Production planning | Feature backlog, milestones, dependencies and scope | Planned |
-| UI/UX | Interface requirements and wireframes | Planned |
-| Partnership | Studio-facing overview, role expectations and proposal | Planned |
+I also want this project to serve as proof of my work in game design and product planning. I am currently studying B.Tech in Computer Science, and I want to develop practical experience alongside college.
 
-See the repository folders and Issues for the working backlog. Design decisions should be documented with their rationale; unconfirmed values should not be presented as final specifications.
+The repository will record the work I have personally completed. It will not claim that I have programmed, released or operated a Roblox game when that has not happened.
 
-## Project creator's intended role
+## My intended role
 
-The project creator is the originator of the DEEPCORE concept and current game-design documentation. The intended partnership role is **Original Creator / Game Design Lead**, with a part-time, remote contribution focused on:
+I am the original creator of DEEPCORE and the person responsible for its current game concept and design documentation.
 
-- Maintaining the game vision and design documentation.
-- Defining and reviewing gameplay systems and progression.
-- Making design decisions and prioritising features.
-- Reviewing playable builds and giving structured feedback.
-- Providing creative direction in collaboration with the development team.
+If I work with a Roblox studio, I want to take the role of **Original Creator / Game Design Lead**. My planned responsibilities include:
 
-The intended development partner would provide the production team and technical execution, including engineering, art, UI implementation, testing, publishing, and live operations. These responsibilities and all commercial terms would need to be agreed in a written contract.
+- Maintaining the main game concept and design documents.
+- Explaining how the systems are supposed to work.
+- Making decisions about gameplay, progression and the in-game economy.
+- Reviewing playable versions and reporting what needs to change.
+- Working with the studio on the game's visual and creative direction.
 
-## Partnership interest
+I am a college student, so I am looking for a part-time and remote arrangement. The studio would need to handle the technical development, including programming, 3D assets, UI implementation, testing, publishing and ongoing operations.
 
-DEEPCORE is being prepared for evaluation by established Roblox studios interested in original IP, co-development, or a development partnership.
+The exact responsibilities, ownership and payment terms would have to be agreed before development begins.
 
-A potential partner should have relevant experience in simulator, tycoon, mining, survival, or other progression-driven Roblox experiences. The project is not currently claiming an existing studio partnership, funding arrangement, playable build, or commercial performance.
+## Looking for a development partner
 
-## Important design notes
+I am interested in speaking with established Roblox studios that have experience with simulator, tycoon, mining, survival or progression-based games.
 
-- The 51 catalogue entries are **elements**, not 51 distinct ore types. Additional minerals may be considered separately.
-- Crustal abundance is a broad guide to relative rarity. It does not directly determine deposit grade, quantity, or exact mine depth.
-- The current 30-level / 6-tier structure is the initial design scope and may expand in later updates.
-- Probabilities, costs, progression thresholds, recipes, and balancing values remain provisional until documented and tested.
-- The intended free-to-play design must preserve a complete achievable progression path for non-paying players.
+I am open to discussing a development partnership where the studio handles production and I continue contributing to the game as its original creator and design lead.
 
-## Contributing and feedback
+There is no studio partnership or funding agreement in place at the moment. I am currently preparing the documentation so that a studio can review the project and decide whether it is a good fit.
 
-This repository currently records the original creator's design work. External contributions, implementation work, or use of the DEEPCORE concept require prior discussion and explicit agreement.
+## What still needs to be done
 
-For feedback or a serious development-partnership discussion, open an issue or contact the repository owner through GitHub.
+Some of the main tasks are:
 
-## Intellectual property
+- Decide which resources appear on each of the 30 initial mine levels.
+- Complete the ore-to-tool compatibility list.
+- Define crafting recipes and material requirements.
+- Set resource sale prices and processing values.
+- Balance deposit quantities and regeneration times.
+- Define backpack capacities, repair costs and equipment durability values.
+- Complete rank requirements and progression targets.
+- Define vehicle statistics and costs.
+- Prepare UI wireframes and a production roadmap.
+- Prepare a studio-facing pitch and partnership proposal.
 
-DEEPCORE is an original project concept and its documentation is maintained by the project creator. **No licence is granted to reproduce, commercialise, or develop the DEEPCORE IP merely by viewing or cloning this repository.** Any collaboration or commercial use must be authorised separately in a written agreement.
+These tasks will be tracked as the repository develops.
+
+## Project and IP
+
+DEEPCORE is my original game concept. The documentation in this repository records my current work on the project.
+
+Public access to this repository does not grant permission to reproduce, sell, publish or commercially develop DEEPCORE. Anyone interested in using the concept or working on the project should contact me first so that the terms can be discussed in writing.
 
 ---
 
-*DEEPCORE — Dig deeper. Build further.*
+**DEEPCORE — Dig deeper. Build further.**
