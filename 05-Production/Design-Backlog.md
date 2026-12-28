@@ -2,73 +2,112 @@
 
 This file tracks the current state of DEEPCORE's design. It separates confirmed rules from values and systems that still need decisions.
 
+## Project direction
+
+- Cross-platform game design project
+- Possible standalone PC version for Steam / Epic Games Store
+- Possible Roblox adaptation
+- Shared core design with separate platform-specific implementation and monetisation
+
 ## Confirmed design
 
-- Roblox Mining Tycoon / Simulator / Survival concept
-- Shared surface world with private mines
+- Mining, industry, exploration and survival simulator concept
 - Initial plan of 30 mine levels across six geological tiers
-- Checkpoints every five levels
+- Normal resources distributed throughout all five levels of their respective tier
+- Normal resource selection weighted by crustal abundance (ppm)
+- Unusual resource checks run during deposit generation
+- Unusual deposits replace normal deposits; they do not add extra deposits
+- Deposit regeneration can generate a different resource and a different random quantity
+- Deposit quantity is selected within element-specific minimum and maximum limits
+- Deposit quantity estimates are deliberately broad for basic information
 - Three ore quality grades: Poor, Medium and Good
+- Natural quality can occur in every geological tier
+- Tool-driven quality checks happen separately for each extracted unit
+- Tool quality-upgrade rules differ between Tiers 1–4 and Tiers 5–6
+- Research has separate Discovery Luck and Quality Upgrade Luck effects
+- Research slots are permanent unlocks; research buffs are temporary
 - Tool-to-ore compatibility is mandatory
-- Carried and banked resources are treated separately
-- Death removes 5% of carried ordinary materials; Coins, Mythril and banked resources are protected
+- The current Roblox adaptation uses a shared surface world with private mines
+- The Roblox adaptation has no player-to-player trading or resource transfers
+- The Roblox adaptation has no cooperative mining or shared underground progression
 - Coins have exactly three uses: repairs, Mythril conversion and headquarters expansion
 - One-way conversion: 1 Coin = 0.1 Mythril
-- Mythril is non-transferable
-- No player-to-player trading or resource transfers
-- Free players must be able to complete the full progression
+- Mythril is non-transferable in the Roblox design
+- The Roblox adaptation must allow full free progression
 - Miner GOD includes a one-time reward set and an optional restart
 
-## Needs specification
+## Resource distribution decisions
 
-### Mining and resources
-- [ ] Assign resources to the initial 30 levels
-- [ ] Decide which non-element minerals are included in the first release
-- [ ] Set deposit quantities
-- [ ] Set regeneration cooldowns
-- [ ] Finalise Poor / Medium / Good probabilities
-- [ ] Define the exact Mythril drop attempt
+- [x] Six geological tiers mapped to five levels each
+- [x] Normal element availability across all five levels of each tier
+- [x] Normal element weights based on crustal abundance
+- [x] Unusual-resource probabilities and eligible element groups
+- [x] Weighted selection for unusual resources
+- [x] Deposit generation and regeneration behaviour
+- [x] Quantity estimates and detection information rules
+- [ ] Finalise exact unusual-resource selection weights
+- [ ] Calculate normal selection probabilities for all six tiers
+- [ ] Define deposit quantity ranges for each element
+- [ ] Define regeneration cooldowns
+- [ ] Finalise quality probability tables and guaranteed-quality interaction
+- [ ] Define tool-specific quality-upgrade probabilities
 
-### Equipment and crafting
+## Equipment and crafting
+
 - [ ] Complete the ore-to-pickaxe compatibility matrix
 - [ ] Define tool statistics and durability
 - [ ] Write crafting recipes and material requirements
 - [ ] Define backpack levels and capacities
 - [ ] Define specialised protection requirements
 
-### Survival
+## Survival
+
 - [ ] Define hazard frequency and damage
 - [ ] Define warning signs and detector behaviour
 - [ ] Define when checkpoint transport is restricted
 - [ ] Test whether the 5% carried-resource loss is fair
+- [ ] Define standalone PC death and loss rules
 
-### Economy and headquarters
+## Economy and headquarters
+
 - [ ] Set raw and processed sale prices
 - [ ] Set repair costs
-- [ ] Set Coin bundle sizes and prices
+- [ ] Set Coin bundle sizes and prices for Roblox
 - [ ] Set headquarters floor prices
 - [ ] List facilities and their unlock costs
 - [ ] Define machinery and processing values
 - [ ] Define garage expansion and vehicle capacity rules
+- [ ] Decide standalone PC business model and pricing
 
-### Progression
+## Research and detection
+
+- [x] Separate Discovery Luck and Quality Upgrade Luck
+- [x] Define permanent research slots and temporary buff activations
+- [x] Define repeat-purchase duration stacking
+- [x] Define replacement rules when no free slot is available
+- [x] Define free detector daily limit, duration and reset
+- [x] Define detector information limits and radar behaviour
+- [ ] Set research buff prices, durations and numerical effects
+- [ ] Define exact detection radii and barrier thickness limits
+- [ ] Define premium detector catalogue and prices
+- [ ] Specify Geological Assessment interface and map behaviour
+
+## Progression
+
 - [ ] Set rank thresholds
 - [ ] Define discovery and mining quantity requirements
 - [ ] Define Ore Collection Index completion rules
 - [ ] Specify the GOD restart flow
 
-### Premium systems
-- [ ] Set premium product prices
-- [ ] Confirm which products support Mythril
-- [ ] Specify Research Laboratory selections and dependencies
-- [ ] Define how research buffs stack
-- [ ] Specify Geological Assessment interface and information
+## Production and platform versions
 
-### Production
-- [ ] Create UI/UX wireframes
-- [ ] Create a development milestone plan
-- [ ] Define a first playable prototype scope
-- [ ] Prepare a studio partnership proposal
+- [ ] Define first playable prototype scope
+- [ ] Create UI/UX wireframes for PC and Roblox input layouts
+- [ ] Define a development milestone plan
+- [ ] Define standalone PC world and multiplayer structure
+- [ ] Document Roblox-specific technical and monetisation requirements
+- [ ] Prepare a PC studio pitch and partnership proposal
+- [ ] Prepare a Roblox studio pitch and partnership proposal
 
 ## Working rule
 
