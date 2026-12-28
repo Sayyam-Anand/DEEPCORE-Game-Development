@@ -86,11 +86,11 @@ Two separate luck effects have been identified:
 
 Research buffs apply to the player, not to one specific pickaxe. They therefore apply when the player uses any eligible mining tool.
 
-Research slots are permanent unlocks. The player starts with one slot. Each additional permanent slot costs 50 Mythril. Buff activations are temporary and have a fixed duration per purchase. Buying the same active buff again adds its standard duration to the remaining time; players cannot choose a custom duration.
+Research Laboratory access is Robux-only in the Roblox version, and research buffs are purchased with Robux. Research slots are permanent unlocks. The player starts with one slot. Each additional permanent slot costs 50 Mythril. Buff activations are temporary and have a fixed duration per purchase. Buying the same active buff again adds its standard duration to the remaining time; players cannot choose a custom duration.
 
 If a player buys a different buff without an available slot, it replaces an active buff and the replaced buff's remaining time is lost. A player cannot activate duplicate copies of the same buff in separate slots.
 
-Buff prices and durations will depend on gameplay advantage: stronger or more useful buffs should cost more and last for less time. Exact prices, durations and effects are TBD.
+Buff prices and durations will depend on gameplay advantage: stronger or more useful buffs should cost more and last for less time. Exact buff prices in Robux, durations and effects are TBD. The standalone PC version's research access and payment model are TBD.
 
 ### 7. Deposit Detection
 
