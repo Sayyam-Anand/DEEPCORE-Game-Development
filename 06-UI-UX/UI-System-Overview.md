@@ -4,6 +4,8 @@
 
 This document lists the main interface systems planned for DEEPCORE. It defines the information each interface should provide. Screen layouts, visual design and interaction flows are still to be designed.
 
+DEEPCORE may be developed as a standalone PC game or as a Roblox adaptation. The core information should remain consistent where possible, while controls, layouts and input behaviour can differ by platform.
+
 ## Planned interfaces
 
 ### 1. Player Status
@@ -29,7 +31,7 @@ The inventory should distinguish:
 - Mythril
 - Carried resources and banked resources
 
-Banked resources are protected from death. Carried ordinary materials are subject to the 5% loss rule on death.
+Banked resources are protected from death. Carried ordinary materials are subject to the 5% loss rule in the current Roblox design.
 
 ### 3. Ore Collection Index
 
@@ -54,6 +56,7 @@ Planned information:
 - Durability
 - Special abilities
 - Ore compatibility
+- Quality-upgrade probabilities, where applicable
 - Repair status, where applicable
 
 Compatibility must be visible. Mining power does not allow a tool to mine an ore for which it is not compatible.
@@ -70,34 +73,73 @@ Planned information:
 - Garage expansion
 - Vehicle ownership and capacity
 
-Coins are used for headquarters expansion and facility unlocks.
+Coins are used for headquarters expansion and facility unlocks in the current economy design.
 
-### 6. Research
+### 6. Research Laboratory
 
-Displays Research Laboratory access, research selections and permanent buffs.
+Displays available research buffs, their effects, prices, durations and slot use.
 
-Planned information:
-- Research stat
-- Research tier
-- Buff percentage
-- Used research slots
-- Additional slots unlocked with Mythril
+Two separate luck effects have been identified:
 
-Research Laboratory access is Robux-only. Each research selection permanently buffs one stat. One additional permanent research-buff slot costs 50 Mythril.
+- **Discovery Luck:** Improves the probability of naturally finding Medium and Good quality ore.
+- **Quality Upgrade Luck:** Improves the probability of upgrading extracted ore quality.
 
-### 7. Geological Assessment
+Research buffs apply to the player, not to one specific pickaxe. They therefore apply when the player uses any eligible mining tool.
 
-Displays the underground geological map for players who have purchased this Robux-exclusive feature.
+Research slots are permanent unlocks. The player starts with one slot. Each additional permanent slot costs 50 Mythril. Buff activations are temporary and have a fixed duration per purchase. Buying the same active buff again adds its standard duration to the remaining time; players cannot choose a custom duration.
+
+If a player buys a different buff without an available slot, it replaces an active buff and the replaced buff's remaining time is lost. A player cannot activate duplicate copies of the same buff in separate slots.
+
+Buff prices and durations will depend on gameplay advantage: stronger or more useful buffs should cost more and last for less time. Exact prices, durations and effects are TBD.
+
+### 7. Deposit Detection
+
+Detection equipment provides information about deposits within its detection radius.
+
+Information limits:
+- Basic/free detector: Very broad quantity estimate and resource rarity only.
+- Better premium detectors: Narrower quantity estimate and resource rarity only.
+- Element identity, exact quantity, quality and hazard information are not revealed by ordinary detectors.
+- Geological Assessment reveals the element identity, exact quantity, quality, location and hazard information.
+
+The free Coin-based detector has:
+- Small fixed detection radius
+- Five-minute duration per activation
+- Three purchases per day
+- Daily reset at 00:00 UTC
+- No carryover of unused daily purchases
+- All three activations can be purchased consecutively
+- Only one activation can run at a time
+- Timer continues if the player disconnects
+- Mining can continue while the detector is active
+- Directional markers and a mini-radar
+- All deposits within range appear simultaneously
+- Radar updates as the player moves
+- Cannot detect through solid geological barriers
+
+Premium detector progression:
+- Basic premium detector: Can detect through thin barriers.
+- Advanced premium detector: Can detect through thicker barriers.
+- Geological Assessment: Reveals all deposits regardless of barriers.
+
+Exact radii, barrier thickness limits and prices are TBD.
+
+### 8. Geological Assessment
+
+Displays the underground geological map for players who have purchased this Robux-exclusive feature in the Roblox version.
 
 Planned information:
 - Mine levels and layout
-- Deposit locations and identities
-- Deposit quality and estimated quantity
+- Deposit locations and element identities
+- Exact deposit quantities
+- Deposit quality
 - Hazard locations
 
-The interface must make clear that this is a premium information feature. Players without it can still discover resources through normal gameplay.
+The interface must make clear that this is a premium information feature. Players without it can still discover and mine resources through normal gameplay.
 
-### 8. Checkpoint and Transport
+The standalone PC version's equivalent, if any, will be decided separately.
+
+### 9. Checkpoint and Transport
 
 Shows the player's latest checkpoint and available transport options.
 
@@ -108,9 +150,10 @@ Checkpoint locations are planned every five mine levels. Transport may be restri
 - Show important information without hiding it behind unnecessary menus.
 - Make resource quality and tool compatibility easy to identify.
 - Clearly distinguish carried resources from banked resources.
-- Show the cost and effect before a player confirms a purchase, repair or upgrade.
+- Show the cost, duration and effect before a player confirms a purchase or buff activation.
 - Do not imply that a premium feature is required for basic progression.
-- Keep warnings for hazards readable and consistent with the in-world warning cues.
+- Keep warnings for hazards readable and consistent with in-world warning cues.
+- Design PC and Roblox input layouts separately where their controls require it.
 
 ## Still to design
 
@@ -119,13 +162,9 @@ Checkpoint locations are planned every five mine levels. Transport may be restri
 - [ ] Ore Collection Index layout
 - [ ] Equipment comparison screen
 - [ ] Headquarters management screen
-- [ ] Research screen
+- [ ] Research Laboratory screen
+- [ ] Detector radar and marker interface
 - [ ] Geological Assessment map interface
 - [ ] Checkpoint and transport interface
-- [ ] Mobile, tablet and desktop layouts
-- [ ] Interaction and confirmation flows
+- [ ] PC and Roblox input layouts
 - [ ] Accessibility and readability checks
-
-## Current status
-
-This is a functional interface list, not a completed UI design. Wireframes, visual assets and usability testing have not been completed.
