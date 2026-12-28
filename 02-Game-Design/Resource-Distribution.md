@@ -207,6 +207,8 @@ Unusual deposits have their own guaranteed quality assignment, as described in S
 
 ## 10. Research slots and temporary buffs
 
+In the Roblox version, Research Laboratory access is Robux-only and research buffs are purchased with Robux. The standalone PC version's equivalent access and payment model are TBD.
+
 The player starts with one research slot.
 
 - Each additional research slot costs 50 Mythril.
@@ -225,7 +227,7 @@ Purchase and activation rules:
 4. If no slot is available, buying a different buff replaces an active buff and the replaced buff's remaining time is lost.
 5. The same buff cannot be activated in multiple slots to double its effect.
 
-Exact buff prices, durations and effects are TBD.
+Exact buff prices in Robux, durations and effects are TBD.
 
 ## 11. Open values and implementation details
 
