@@ -1,13 +1,18 @@
 # DEEPCORE
-### Roblox Mining Tycoon / Simulator / Survival
+### Mining, Industry, Exploration and Survival Simulator
 
-DEEPCORE is a Roblox game concept I have been working on. The idea is to let players start as beginner miners, explore their own underground mine, collect geological resources, make better equipment, deal with underground hazards and expand an industrial headquarters.
+DEEPCORE is a game concept I have been working on. Players start with basic mining equipment, explore an underground mine, collect geological resources, make better equipment, deal with underground hazards and expand an industrial headquarters.
 
-I want the game to have long-term progression, but I also want its systems to make sense. The resources, equipment, mining requirements, economy and player progression should work together.
+I am developing DEEPCORE as a general game design project rather than designing it for only one platform. The main game systems should be documented separately from the changes needed to build the game on a particular platform.
 
-I created this repository to document the project properly, keep track of my decisions and prepare DEEPCORE for a possible development partnership with an established Roblox studio.
+There are two possible versions:
 
-> **Current status:** Pre-production. I have developed the core concept and game design documentation. There is no playable Roblox version yet.
+- **Standalone PC game:** A full simulator game intended for platforms such as Steam or the Epic Games Store.
+- **Roblox version:** An adaptation of the same core design for Roblox, including its technical limits, multiplayer structure and platform economy.
+
+The two versions can share the main gameplay systems. Their controls, interface, technical implementation, multiplayer features and monetisation do not have to be identical.
+
+> **Current status:** Pre-production. I have developed the core concept and a growing set of design rules. There is no playable build on either platform.
 
 ---
 
@@ -15,132 +20,121 @@ I created this repository to document the project properly, keep track of my dec
 
 | Detail | Current plan |
 |---|---|
-| Platform | Roblox |
-| Genre | Mining tycoon, simulator and survival |
-| Main activity | Explore, mine, process resources, craft equipment and expand your base |
+| Project type | Cross-platform game design project |
+| Genre | Mining simulator, industrial tycoon, exploration and survival |
+| Possible platforms | Standalone PC (Steam / Epic Games Store) and Roblox |
+| Main activity | Explore, mine, process resources, craft equipment and expand an industrial base |
 | Mine structure | 30 initial levels divided into 6 geological tiers |
 | Resource catalogue | 51 elements and metals |
 | Progression goal | Around 30–50 hours for a dedicated player to reach Miner GOD |
-| Multiplayer | Shared surface area; each player has their own private mine |
+| Multiplayer | Platform-specific; the current design includes private mines and a shared surface for the Roblox adaptation |
 | Current stage | Game design and pre-production |
 
-These are the current plans. Some values and systems still need to be specified and tested.
+These are design targets and current decisions. They have not yet been tested in a playable build.
 
 ## How the game works
 
-A player starts with basic tools and a small headquarters. They enter their private mine, collect resources and use what they find to improve their equipment and industrial facilities.
+A player starts with basic tools and a small headquarters. They enter an underground mine, search for deposits, collect resources and use those resources to improve their equipment and industrial facilities.
 
 The main gameplay cycle is:
 
-1. Enter the mine and explore new levels.
-2. Find deposits and identify the resources available.
-3. Mine deposits using equipment that meets their material requirements.
-4. Bring collected resources back to the headquarters.
-5. Sell, smelt or process materials.
+1. Enter the mine and explore its levels.
+2. Search for deposits and decide which ones are worth mining.
+3. Extract resources using equipment that meets the material requirements.
+4. Manage backpack space and decide what to carry or bank.
+5. Return to the headquarters to sell, smelt or process resources.
 6. Use materials to make equipment, machines, vehicles and other items.
-7. Expand the headquarters and prepare for deeper mine levels.
-8. Manage hazards and continue progressing through the miner ranks.
+7. Expand the industrial operation and prepare for deeper levels.
+8. Manage underground hazards and progress through the miner ranks.
 
-The aim is to give players a reason to keep exploring and improving their mining operation.
+The aim is to give players reasons to explore, make decisions about resource use and improve their mining operation over time.
 
-## Main design decisions
+## Main design areas
 
 ### Mining and resources
 
-The initial plan includes 30 mine levels and 6 geological tiers. The resource catalogue currently contains 51 elements and metals. I am also considering additional minerals and geological materials.
+The initial mine has 30 levels divided into six geological tiers. The resource catalogue contains 51 elements and metals. Crustal abundance (ppm) is used as a broad guide for rarity and normal resource frequency. It is not treated as a literal depth map.
 
-Crustal abundance is being used as a general guide for resource rarity. It does not automatically decide the exact mine level, deposit quantity or ore quality.
+Normal resources are distributed across all five levels of their geological tier. Unusual deposits can also appear outside their usual tier under separate probability rules. Deposit quantity is finite, and a new deposit is generated after its cooldown.
 
-Deposits have limited quantities and regenerate after a cooldown. Extracted resources can have Poor, Medium or Good quality.
+### Equipment and ore quality
 
-### Equipment
+Mining tools have material compatibility requirements. A higher mining-power value does not allow a tool to mine a material it is incompatible with.
 
-Different deposits have different pickaxe material requirements. A stronger mining-power statistic should not allow a player to mine a material with an incompatible tool.
-
-Equipment includes pickaxes, axes, shovels, backpacks, protective gear, machines and vehicles. The complete compatibility list and crafting requirements still need to be finalised.
+Extracted units can have Poor, Medium or Good quality. Tool statistics can improve the chance of obtaining a higher-quality unit. Research can also provide player-level luck effects that apply across the tools the player uses.
 
 ### Survival
 
-The initial hazards include cave-ins and gas explosions. Players should receive warnings through environmental signs, sounds or detectors where possible.
+The initial hazards include cave-ins and gas explosions. Players should receive warnings through environmental signs, sounds or detection systems where possible.
 
-Death has a cost, but I want players to have a reasonable chance to recognise danger and react before it happens.
+Death has a cost, but the player should have a reasonable chance to recognise danger and react before it happens.
 
-### Headquarters
+### Industrial headquarters
 
-Each player has one personal industrial headquarters. Its facilities include storage, smelting, power generation, processing and a vehicle garage.
+The player develops an industrial headquarters containing storage, smelting, power generation, processing and vehicle facilities. The building expands as the player invests in its development.
 
-The building expands vertically as the player spends Coins on base expansion. Facilities and machinery are unlocked within the building.
+### Economy and platform versions
 
-### Economy
+The core design includes Coins and Mythril, with separate uses and rules. The way players buy content will depend on the platform.
 
-The game uses two currencies:
+The Roblox version can use Robux and Roblox-specific purchases. A standalone PC version would need its own pricing and monetisation plan, such as a paid game, optional downloadable content or an in-game purchase system. No PC real-money prices or exchange rates have been decided.
 
-- **Coins:** Used for repairs, Mythril conversion and headquarters expansion.
-- **Mythril:** A rare mineral used for eligible premium equipment, machines and additional research slots.
-
-Coins are earned by selling raw or processed resources. The intended free progression path should remain achievable without Robux.
-
-### Progression
-
-Players progress through miner ranks as they explore geological tiers, discover resources and complete mining requirements.
-
-Miner GOD is the long-term achievement. It has additional rewards and an optional restart system.
-
-The exact rank requirements and balancing values still need to be completed.
+An in-game currency having a real-money purchase price does not mean players can withdraw it or exchange earned currency for cash. That would require a separate design decision.
 
 ## What I have planned so far
 
 | Area | Current work |
 |---|---|
-| Game concept | Core idea and gameplay cycle defined |
-| Mining | Main rules and deposit system defined |
+| Core concept | Main gameplay loop and project direction defined |
+| Mining | Deposit generation, resource distribution and quality rules being specified |
 | Resources | 51-element catalogue prepared |
 | Equipment | Main equipment categories and compatibility principle defined |
 | Survival | Initial hazards and death rules defined |
-| Economy | Coin and Mythril uses defined |
+| Economy | Core Coin and Mythril rules defined; platform-specific monetisation still needs work |
 | Headquarters | Main building and facility structure defined |
 | Progression | Miner ranks and Miner GOD rewards defined |
-| Production details | Recipes, prices, exact level distribution and other values still need work |
+| Detection | Free detector limits, premium detection and Geological Assessment rules being specified |
+| Production | Recipes, prices, exact balancing values and implementation plans still need work |
 
-I will keep unfinished decisions marked as **TBD** until they are properly specified. I don't want provisional numbers to be mistaken for final game rules.
+I will keep unfinished decisions marked as **TBD** until they are properly specified. Examples and provisional numbers should not be mistaken for final values.
 
 ## Why I created this repository
 
 I want one place where the complete project can be followed. It should show how the game is planned, what decisions have been made, what still needs work and how the design changes over time.
 
-I also want this project to serve as proof of my work in game design and product planning. I am currently studying B.Tech in Computer Science, and I want to develop practical experience alongside college.
+I also want this project to serve as evidence of my work in game design and product planning. I am currently studying B.Tech in Computer Science, and I want to develop practical experience alongside college.
 
-The repository will record the work I have personally completed. It will not claim that I have programmed, released or operated a Roblox game when that has not happened.
+The repository will record the work I have personally completed. It will not claim that I have programmed, released or operated a game when that has not happened.
 
 ## My intended role
 
 I am the original creator of DEEPCORE and the person responsible for its current game concept and design documentation.
 
-If I work with a Roblox studio, I want to take the role of **Original Creator / Game Design Lead**. My planned responsibilities include:
+Depending on the development arrangement, I would like to work as the **Original Creator / Game Design Lead**. My planned responsibilities include:
 
 - Maintaining the main game concept and design documents.
 - Explaining how the systems are supposed to work.
 - Making decisions about gameplay, progression and the in-game economy.
 - Reviewing playable versions and reporting what needs to change.
-- Working with the studio on the game's visual and creative direction.
+- Working with the development team on the game's visual and creative direction.
 
-I am a college student, so I am looking for a part-time and remote arrangement. The studio would need to handle the technical development, including programming, 3D assets, UI implementation, testing, publishing and ongoing operations.
+I am a college student, so any partnership would need to fit around my studies. A part-time and remote arrangement is preferable. The development team would handle the technical work agreed for the project, such as programming, 3D assets, UI implementation, testing, publishing and ongoing operations.
 
 The exact responsibilities, ownership and payment terms would have to be agreed before development begins.
 
-## Looking for a development partner
+## Development opportunities
 
-I am interested in speaking with established Roblox studios that have experience with simulator, tycoon, mining, survival or progression-based games.
+I am open to discussing DEEPCORE with teams that develop simulator, tycoon, mining, survival or progression-based games.
 
-I am open to discussing a development partnership where the studio handles production and I continue contributing to the game as its original creator and design lead.
+The project is not limited to a Roblox partnership. A Roblox studio could review the Roblox adaptation, while an independent game studio could review the standalone PC version. Each version would need a separate production and commercial plan.
 
-There is no studio partnership or funding agreement in place at the moment. I am currently preparing the documentation so that a studio can review the project and decide whether it is a good fit.
+There is no studio partnership or funding agreement in place at the moment. I am preparing the documentation so that a potential development partner can review the concept and decide whether it is a good fit.
 
 ## What still needs to be done
 
 Some of the main tasks are:
 
-- Decide which resources appear on each of the 30 initial mine levels.
+- Finish resource distribution and deposit-generation rules.
 - Complete the ore-to-tool compatibility list.
 - Define crafting recipes and material requirements.
 - Set resource sale prices and processing values.
@@ -149,7 +143,8 @@ Some of the main tasks are:
 - Complete rank requirements and progression targets.
 - Define vehicle statistics and costs.
 - Prepare UI wireframes and a production roadmap.
-- Prepare a studio-facing pitch and partnership proposal.
+- Separate shared game rules from Roblox and standalone PC implementation decisions.
+- Prepare platform-specific pitches and partnership proposals.
 
 These tasks will be tracked as the repository develops.
 
