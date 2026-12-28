@@ -28,6 +28,10 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - Research slots are permanent unlocks; research buffs are temporary
 - Tool-to-ore compatibility is mandatory
 - The current Roblox adaptation uses a shared surface world with private mines
+- Standalone PC is single-player only
+- Standalone PC includes NPCs with service roles and mission-giving roles
+- Standalone PC missions include simple tasks and multi-stage progressive assignments
+- Roblox has no dedicated NPC or mission system under the current design
 - The Roblox adaptation has no player-to-player trading or resource transfers
 - The Roblox adaptation has no cooperative mining or shared underground progression
 - Coins have exactly three uses: repairs, Mythril conversion and headquarters expansion
@@ -99,12 +103,25 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - [ ] Define Ore Collection Index completion rules
 - [ ] Specify the GOD restart flow
 
+## NPCs and missions — standalone PC
+
+- [x] Confirm single-player structure
+- [x] Confirm NPCs provide services and issue missions
+- [x] Confirm both simple and multi-stage progressive missions
+- [ ] Decide NPC identity depth: functional role-only or named characters with personalities and dialogue
+- [ ] Define NPC roster and service responsibilities
+- [ ] Define mission categories, objectives, rewards and repeat rules
+- [ ] Connect progressive missions to mine depth, equipment and player progression
+- [ ] Decide whether any mission content is story-driven
+
 ## Production and platform versions
 
 - [ ] Define first playable prototype scope
 - [ ] Create UI/UX wireframes for PC and Roblox input layouts
 - [ ] Define a development milestone plan
-- [ ] Define standalone PC world and multiplayer structure
+- [x] Define standalone PC multiplayer structure: single-player only
+- [x] Define PC-specific NPC and mission scope
+- [x] Define Roblox scope without a dedicated NPC or mission system
 - [ ] Document Roblox-specific technical and monetisation requirements
 - [ ] Prepare a PC studio pitch and partnership proposal
 - [ ] Prepare a Roblox studio pitch and partnership proposal
