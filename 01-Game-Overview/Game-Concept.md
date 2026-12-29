@@ -41,7 +41,7 @@ The current Roblox adaptation uses a shared surface world with personal plots, f
 
 Players may visit another player's surface headquarters, but visits are observational only. Visitors cannot enter another player's underground mine, take resources, operate machinery or change anything.
 
-The standalone PC version is planned as a single-player game. It will not include player-versus-player or player-to-player multiplayer. NPCs and missions will provide additional interaction and objectives. NPCs will have service roles and mission-giving roles. The PC mission system will include both simple tasks and longer, multi-stage assignments.
+The standalone PC version is planned as a paid, single-player game. It will not include player-versus-player or player-to-player multiplayer. NPCs and missions will provide additional interaction and objectives. NPCs will have service roles and mission-giving roles. The PC mission system will include both simple tasks and longer, multi-stage assignments. Its main storyline will combine mystery, exploration and survival.
 
 The Roblox adaptation retains its shared surface world and private-mine structure. It will not have a dedicated NPC or mission system under the current design, to keep that version's scope simpler for its intended audience.
 
@@ -83,7 +83,7 @@ The following should be documented separately for each version:
 - Platform policies and payment systems
 - Content updates and post-launch operations
 
-A Roblox purchase using Robux should not automatically be assigned the same price or function in the standalone PC version. PC pricing, downloadable content and any real-money-linked currency system remain TBD.
+A Roblox purchase using Robux should not automatically be assigned the same price or function in the standalone PC version. The PC base game is planned to be paid. Optional PC purchases are limited to custom skins, Coin bundles, Mythril bundles, overpowered gear and high-tech information-advantage tools. No other features or content are planned to be sold separately. PC prices will be set independently of Roblox prices.
 
 ## Open questions
 
