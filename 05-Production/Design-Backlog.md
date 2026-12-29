@@ -32,11 +32,18 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - Standalone PC includes NPCs with service roles and mission-giving roles
 - Standalone PC missions include simple tasks and multi-stage progressive assignments
 - Standalone PC main storyline combines mystery, exploration and survival
-- PC storyline centres on an ancient underground research facility and the Mythril experiment
+- PC storyline centres on one ancient underground research facility beyond the initial 30 levels; its ancient civilisation became extinct after a failed Mythril experiment caused an uncontrolled energy release
+- The player discovers a partially collapsed ancient tunnel leading to the facility; entry requires Miner Expert rank
+- Tunnel obstructions require upgraded mining tools for smaller blockages and specialised machinery for major collapses
+- Recoverable ancient equipment is always damaged and must be repaired by the omniscient trader after tunnel discovery
+- Story evidence is revealed gradually through documents, researcher recordings and security footage
+- Selected computer terminals may use color-sequence number password puzzles; important unlocked terminals provide 1–2 documents and a video cutscene
 - Omniscient Trader has multiple fixed, progression-dependent spawn locations and trades in everything
 - Trader offers the same services at every spawn location
 - Trader repair service for ancient equipment unlocks after tunnel discovery
 - Trader inventory keeps core items available; rare items and advanced equipment unlock through progression
+- Trader location depends on player progression and discoveries; NPCs may provide hints, and the map points only to the nearest eligible known spawn location
+- Trader provides the same services at every fixed spawn location
 - Roblox has no dedicated NPC or mission system under the current design
 - The Roblox adaptation has no player-to-player trading or resource transfers
 - The Roblox adaptation has no cooperative mining or shared underground progression
@@ -111,6 +118,24 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - [ ] Define Ore Collection Index completion rules
 - [ ] Specify the GOD restart flow
 
+## Storyline — standalone PC
+
+- [x] Confirm mystery, exploration and survival as the main story themes
+- [x] Establish the player as an independent miner who discovers the mystery
+- [x] Define an ancient human civilisation and its sudden extinction
+- [x] Connect the extinction to a failed geological experiment involving Mythril
+- [x] Define Mythril's energy storage and energy interaction properties for the story
+- [x] Establish one research facility beyond the initial 30 mine levels
+- [x] Define ancient tunnel discovery, Miner Expert entry requirement and clearance approach
+- [x] Define gradual story delivery through documents, researcher recordings and security footage
+- [x] Define selected terminal password puzzles using colored number clues
+- [ ] Define the civilisation's name, history and exact chronology
+- [ ] Define the experiment, energy release mechanism and final catastrophe details
+- [ ] Design the facility layout and story reveal sequence
+- [ ] Define the ancient tunnel discovery trigger and specialised clearance machinery
+- [ ] Define terminal count, puzzle variations and cutscene sequence
+- [ ] Define the main storyline mission chain and ending
+
 ## NPCs and missions — standalone PC
 
 - [x] Confirm single-player structure
@@ -118,7 +143,11 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - [x] Confirm both simple and multi-stage progressive missions
 - [x] Confirm NPCs have fixed roles and individual identities
 - [x] Define omniscient trader's general service and spawn-location rules
+- [x] Define trader's progression-dependent fixed spawn locations, NPC hints and nearest eligible map marker
+- [x] Define same trader services at every spawn point and progression-based inventory unlocks
+- [x] Define ancient equipment repair unlock after tunnel discovery
 - [ ] Define trader inventory, spawn timing and exact location-selection rules
+- [ ] Define trader's exact nearest-eligible-location map logic and hint frequency
 - [ ] Define NPC roster and remaining service responsibilities
 - [ ] Define mission categories, objectives, rewards and repeat rules
 - [ ] Connect progressive missions to mine depth, equipment and player progression
