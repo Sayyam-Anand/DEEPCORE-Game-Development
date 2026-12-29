@@ -31,6 +31,12 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - Standalone PC is single-player only
 - Standalone PC includes NPCs with service roles and mission-giving roles
 - Standalone PC missions include simple tasks and multi-stage progressive assignments
+- Standalone PC main storyline combines mystery, exploration and survival
+- PC storyline centres on an ancient underground research facility and the Mythril experiment
+- Omniscient Trader has multiple fixed, progression-dependent spawn locations and trades in everything
+- Trader offers the same services at every spawn location
+- Trader repair service for ancient equipment unlocks after tunnel discovery
+- Trader inventory keeps core items available; rare items and advanced equipment unlock through progression
 - Roblox has no dedicated NPC or mission system under the current design
 - The Roblox adaptation has no player-to-player trading or resource transfers
 - The Roblox adaptation has no cooperative mining or shared underground progression
@@ -81,7 +87,9 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - [ ] List facilities and their unlock costs
 - [ ] Define machinery and processing values
 - [ ] Define garage expansion and vehicle capacity rules
-- [ ] Decide standalone PC business model and pricing
+- [x] Decide standalone PC business model: paid base game
+- [x] Limit optional PC purchases to skins, Coins, Mythril, overpowered gear and high-tech information tools
+- [ ] Set standalone PC base-game price and optional purchase prices
 
 ## Research and detection
 
@@ -108,8 +116,10 @@ This file tracks the current state of DEEPCORE's design. It separates confirmed 
 - [x] Confirm single-player structure
 - [x] Confirm NPCs provide services and issue missions
 - [x] Confirm both simple and multi-stage progressive missions
-- [ ] Decide NPC identity depth: functional role-only or named characters with personalities and dialogue
-- [ ] Define NPC roster and service responsibilities
+- [x] Confirm NPCs have fixed roles and individual identities
+- [x] Define omniscient trader's general service and spawn-location rules
+- [ ] Define trader inventory, spawn timing and exact location-selection rules
+- [ ] Define NPC roster and remaining service responsibilities
 - [ ] Define mission categories, objectives, rewards and repeat rules
 - [ ] Connect progressive missions to mine depth, equipment and player progression
 - [ ] Decide whether any mission content is story-driven
