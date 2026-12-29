@@ -41,7 +41,7 @@ The current Roblox adaptation uses a shared surface world with personal plots, f
 
 Players may visit another player's surface headquarters, but visits are observational only. Visitors cannot enter another player's underground mine, take resources, operate machinery or change anything.
 
-The standalone PC version is planned as a paid, single-player game. It will not include player-versus-player or player-to-player multiplayer. NPCs and missions will provide additional interaction and objectives. NPCs will have service roles and mission-giving roles. The PC mission system will include both simple tasks and longer, multi-stage assignments. Its main storyline will combine mystery, exploration and survival.
+The standalone PC version is planned as a paid, single-player game. It will not include player-versus-player or player-to-player multiplayer. NPCs and missions will provide additional interaction and objectives. NPCs will have service roles and mission-giving roles. The PC mission system will include both simple tasks and longer, multi-stage assignments. Its main storyline will combine mystery, exploration and survival: the player, an independent miner, discovers an ancient tunnel leading beyond the initial 30 mine levels to one abandoned research facility built by a long-extinct human civilisation. The civilisation's research into Mythril ended in an uncontrolled energy release. The player uncovers what happened gradually through research documents, computer terminals, researcher recordings and security footage. The detailed story decisions are recorded in [Main Storyline](../02-Game-Design/Main-Storyline.md).
 
 The Roblox adaptation retains its shared surface world and private-mine structure. It will not have a dedicated NPC or mission system under the current design, to keep that version's scope simpler for its intended audience.
 
@@ -87,4 +87,4 @@ A Roblox purchase using Robux should not automatically be assigned the same pric
 
 ## Open questions
 
-Crafting recipes, machine specifications, exact balancing values, PC NPC identities and character depth, mission rewards and progression links, platform-specific monetisation and the final production scope still need to be specified.
+Crafting recipes, machine specifications, exact balancing values, final NPC roster, mission rewards and progression links, detailed storyline chronology, facility layout, puzzle variations, platform-specific monetisation and the final production scope still need to be specified.
