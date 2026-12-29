@@ -66,17 +66,19 @@ These are Roblox-specific rules. They should not be copied directly into the sta
 
 ## Standalone PC monetisation
 
-The standalone PC version does not yet have a confirmed business model.
+The standalone PC version is planned as a paid game. The player pays for the base game, which includes the full core gameplay, mine progression, main storyline, NPCs and missions.
 
-Possible models to evaluate later include:
-- Paid base game
-- Optional downloadable content
-- Cosmetic purchases
-- Optional in-game purchases
+The only planned optional real-money purchases are:
 
-If a PC version uses an in-game currency with a real-money purchase price, the pricing and earning rules must be specified separately. A real-money purchase price does not mean players can withdraw earned currency or exchange it for cash.
+1. Custom skins
+2. Coin bundles
+3. Mythril bundles
+4. Overpowered gear
+5. High-tech information-advantage tools
 
-No real-money prices, conversion rates, cash-out features or player-to-player financial transfers have been approved.
+No other features, systems, mine levels, missions, NPCs or story content are planned to be paywalled or sold separately. The user intends to keep additional monetisation comparatively limited because the base game is already paid.
+
+PC prices will be set independently of Roblox Robux prices. PC purchases use real money directly. This does not create a cash-out system, currency exchange or player-to-player financial transfer. Earned Coins or Mythril cannot be withdrawn as cash under this design.
 
 ## Economy boundaries
 
@@ -94,6 +96,7 @@ No real-money prices, conversion rates, cash-out features or player-to-player fi
 - Exact Mythril drop denominator
 - Which premium products accept Mythril
 - Roblox premium product prices
-- Standalone PC business model and pricing
-- Whether any PC version currency is purchasable with real money
+- Standalone PC base-game price
+- Coin and Mythril bundle sizes and PC real-money prices
+- Prices and balance rules for optional overpowered gear and high-tech information tools
 - How platform-specific purchases are presented in the interface
