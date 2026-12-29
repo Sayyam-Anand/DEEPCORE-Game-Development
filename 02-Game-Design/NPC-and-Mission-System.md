@@ -21,7 +21,25 @@ NPCs will serve two main purposes:
 1. **Functional NPCs:** Provide useful services connected to the mining operation. Possible examples include shopkeepers, mechanics, researchers and mining supervisors. The final roster and exact responsibilities are TBD.
 2. **Mission NPCs:** Give the player objectives, contracts or assignments.
 
-An NPC may have a service role, a mission-giving role or both. The exact distribution is TBD.
+An NPC may have a service role, a mission-giving role or both. NPCs will have names, individual personalities, dialogue and backgrounds. The exact distribution of roles is TBD.
+
+## Omniscient Trader
+
+The standalone PC version will include an omniscient trader who trades in everything. The trader is a recurring NPC with multiple fixed spawn locations across the world.
+
+- The trader offers the same services at every spawn location.
+- The trader's location is player-dependent and can change based on the player's progression and discoveries.
+- Other NPCs may provide hints about the trader's current whereabouts.
+- The player can discover the trader's fixed locations through exploration.
+- Once the player has discovered the relevant locations, the map can show the trader's location, but only at the nearest eligible location to the player. It should not direct the player to a faraway spawn point.
+- The trader's general inventory contains core items that remain available. Rare items and advanced equipment unlock through player progression.
+- The trader's ancient-equipment repair service unlocks after the player discovers the ancient tunnel.
+
+The trader's exact inventory, location-selection rules, spawn timing and eligible-location rules remain TBD.
+
+## Ancient equipment repairs
+
+Recoverable equipment found in the ancient tunnel is damaged and cannot be used immediately. It must be repaired by the omniscient trader. Repair requirements and costs depend on the equipment and remain TBD.
 
 ## Mission types
 
@@ -52,8 +70,9 @@ The exact mission chains, rewards and relationship to the main progression syste
 
 ## Decisions still open
 
-- Whether NPCs are only defined by their functional roles or have names, personalities and dialogue.
 - Final NPC roster and service responsibilities.
+- Omniscient trader's full inventory, spawn timing and location-selection rules.
+- Exact repair requirements and costs for recovered ancient equipment.
 - Mission categories and objective templates.
 - Which simple missions are repeatable.
 - Mission rewards and balancing.
