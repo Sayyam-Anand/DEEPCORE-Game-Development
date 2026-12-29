@@ -12,7 +12,7 @@ There are two possible versions:
 
 The two versions can share the main gameplay systems. Their controls, interface, technical implementation, multiplayer features, NPC and mission scope, and monetisation do not have to be identical.
 
-The standalone PC version is planned as a paid, single-player game with NPCs and missions. NPCs will provide services and issue missions. The mission system will include both simple tasks and longer, multi-stage assignments. The Roblox adaptation will not have a dedicated NPC or mission system under the current design.
+The standalone PC version is planned as a paid, single-player game with NPCs and missions. NPCs will provide services and issue missions. The mission system will include both simple tasks and longer, multi-stage assignments. Its main storyline follows an independent miner who discovers an ancient research facility connected to Mythril and a long-extinct civilisation. The Roblox adaptation will not have a dedicated NPC or mission system under the current design.
 
 > **Current status:** Pre-production. I have developed the core concept and a growing set of design rules. There is no playable build on either platform.
 
