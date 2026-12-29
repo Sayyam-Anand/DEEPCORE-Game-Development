@@ -12,7 +12,7 @@ There are two possible versions:
 
 The two versions can share the main gameplay systems. Their controls, interface, technical implementation, multiplayer features, NPC and mission scope, and monetisation do not have to be identical.
 
-The standalone PC version is planned as a single-player game with NPCs and missions. NPCs will provide services and issue missions. The mission system will include both simple tasks and longer, multi-stage assignments. The Roblox adaptation will not have a dedicated NPC or mission system under the current design.
+The standalone PC version is planned as a paid, single-player game with NPCs and missions. NPCs will provide services and issue missions. The mission system will include both simple tasks and longer, multi-stage assignments. The Roblox adaptation will not have a dedicated NPC or mission system under the current design.
 
 > **Current status:** Pre-production. I have developed the core concept and a growing set of design rules. There is no playable build on either platform.
 
@@ -79,9 +79,9 @@ The player develops an industrial headquarters containing storage, smelting, pow
 
 The core design includes Coins and Mythril, with separate uses and rules. The way players buy content will depend on the platform.
 
-The Roblox version can use Robux and Roblox-specific purchases. A standalone PC version would need its own pricing and monetisation plan, such as a paid game, optional downloadable content or an in-game purchase system. No PC real-money prices or exchange rates have been decided.
+The Roblox version is planned as free-to-play and can use Robux purchases. The standalone PC version is planned as a paid game with a more limited set of optional purchases: custom skins, Coin bundles, Mythril bundles, overpowered gear and high-tech information-advantage tools. No other features or content are planned to be paywalled or sold separately.
 
-An in-game currency having a real-money purchase price does not mean players can withdraw it or exchange earned currency for cash. That would require a separate design decision.
+PC purchases will use real money, with prices decided independently of Roblox prices. Buying in-game currency does not mean players can withdraw it or exchange earned currency for cash.
 
 ## What I have planned so far
 
